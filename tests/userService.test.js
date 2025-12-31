@@ -3,7 +3,7 @@ const api = require("../modules/api");
 const getUserName = require("../services/userService");
 
 // Mock del módulo api
-jest.mock("./api.js");
+jest.mock("../modules/api");
 
 describe("getUserName", () => {
   test("retorna nombre del usuario", async () => {
